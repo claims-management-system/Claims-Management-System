@@ -10,8 +10,6 @@ Das Projekt zeigt:
 - Saubere Layer-Architektur (Controller → Service → Repository → Entity)  
 - Verwendung moderner Technologien wie Spring Boot, React, JWT und Docker  
 
-Dieses Projekt ist für Studenten konzipiert, die in **2–3 Wochen** ein praxisnahes Fullstack-Projekt umsetzen wollen.
-
 ---
 
 ## 🏗️ Technologien
@@ -163,15 +161,3 @@ Dieses Projekt ist für Studenten konzipiert, die in **2–3 Wochen** ein praxis
 | 1      | Backend + Security + Status-Workflow |
 | 2      | Frontend + State Management + UI |
 | 3      | Datenbank + Tests + Docker + Integration |
-
----
-
-## 💬 Bewerbungsgespräch
-
-Ihr könnt hervorheben:
-
-- Umsetzung eines **Status-Workflows mit Rollen- und Rechteprüfung**  
-- Saubere Trennung von Controller, Service, Repository  
-- Integrationstests & Unit-Tests  
-- Docker-Setup zur lokalen Entwicklung  
-- Nutzung von JWT Auth & Spring Security  
